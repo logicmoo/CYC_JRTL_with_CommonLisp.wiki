@@ -69,36 +69,33 @@ as some startup modes allow certain types of use cases and testing
    -  Opening several REPLs at once
    -  Checking multithreading
 
-Run-mode Documentation
+Documentation  (Please rearrange to the order most needed)
 
-  - [[SWANK/CUSP Server]] 
-  - [[SWANK/CUSP Server]] (port 4005 and 3005)  for the IDEs
-       -- [[Emacs IDE]]
-       -- [[Atom IDE]]
-       -- [[Eclipse IDE]] 
+  - [[Building]]
+  - Config [[SWANK/CUSP Server]] (port 4005 and 3005)  for the IDEs [[Emacs IDE]], [[Atom IDE]], [[Eclipse IDE]] 
   - [[Common Lisp REPL]]
-  - [[SubL REPL]] (CYC's Lisp) [
-  - CYC SubLisp OO System loaded [[SUBLOOP]]
-  - CYC Peer/Client/Server ([Port 3601] stuff)
+  - [[SubL REPL]] (CYC's Lisp)
+  - CYC SubLisp OOP System loaded [[SUBLOOP]]
+  - CYC Peer/Client/Server ([[CYC Ports 3600-3617]] stuff)
   - CYC Natural Language [[Generation]]/[[Understanding]] Modules
   - CYC Semantic Knowledge Sources [[SKSI]] Modules
   - CYC Inference System Modules [[Tacticians]]
   - KB Content in CycL Language (aka as [[MELD]])
-  - [[SUMO/KIF]] Support Tools and Content
+  - [[SUMO/KIF Support]] Tools and Content
   - Open Knowledge Base Connectivity [[OKBC]]  ( P2P Ontology Edit/ Rule Engine control, ya know, Port 7777 Stuff)
-  - [[LarKC Urban Computing]]  (EU's Large Knowledge Collider)
+  - [[LarKC w/ Urban Computing]]  (EU's Large Knowledge Collider)
        ([[Plugins]] designed by the world-leading data scientists already configured with access to over 5 petabytes of live feds with 10,000s of metadata resources all over the world including NASA
           - yes all in one interface))
   - [[SPARQL Services]] (port 8020)
   - [[PENGINES]] SWI-Prolog [[Services]] (port 3020 stuff)
   - [[SubLisp Webserver]] (port 3602 stuff)
   - [[JSP Webserver]] (port 8080 stuff from)
-  - [[CORBA]]//[[KRAKEN]]/[[FET]]
   - Hosting [[PrologMUD]] thru JNI (Port 4000 stuff)
   - Connected to [[IRC Bot]] or not (Port 3334 stuff)
   - [[JDWP Debugging]] (port 5005 stuff)
   - CLOS/SubLOOP aka [[LispSync]] as KL-ONE Language (Like BABYLON but better) 
   - [[SHOP2/STRIPs Planner]]
+  - [[CORBA]]//[[KRAKEN]]/[[FET]]
 
 
  --- Way more stuff to be listed ...
@@ -106,9 +103,6 @@ Run-mode Documentation
   If there was just one more trivial middleware/serverware tool a team had to be assembled to create.. this system already has it ready for you!
   ---
 
-
-
-[[Building]]
 
 
 
