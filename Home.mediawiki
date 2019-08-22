@@ -40,7 +40,7 @@ ABCL Common Lisp "Compiled" Mode   ( cd platform:
    -  ANSI Tests (JVM-only)
    -  Running CL-BENCH
    -  App still works in *our* CL?
-   -  REPL comfy for Common Lisp Hacker
+   -  REPL comfy for Common Lisp Hacker `(lisp-repl)
    -  Optionally enable SubL System `(init-subl)`
    -  Default and most typical startup
    -  Can load any runtime modules
@@ -64,6 +64,7 @@ SubL Lisp Mode
    -  Boots thru as if in JUNIT Mode and then onto a Run-Mode
 
 
+[Building]
 
 Run-mode Documentation
 
