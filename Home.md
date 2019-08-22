@@ -30,19 +30,20 @@ Enough is enough!  The codebase below was designed that no matter what excuse yo
 The platform as it stands has some "startup modes" Here are the reasons they are so varied 
 as some startup modes allow certain types of use cases and testing
 
-[[ABCL Common Lisp Interpreted Mode]] 
+[[ABCL Common Lisp Interpreted Startup Mode]] 
    -  Building the ABCL Common Lisp [["Compiled"]] Mode
    -  Confirm can Emulate anything that ABCL Common Lisp "Compiled" Mode can do but on in non-JVMs like GCJ
    -  ANSI Tests (IKVM, GCJ ) [[Is compiled mode helping?]]
 
-[[ABCL Common Lisp "Compiled" Mode]]   `cd platform ; ./abclc --lisp `
+[[ABCL Common Lisp "Compiled" Startup Mode]]   `cd platform ; ./abclc --lisp `
    -  [[CL-ANSI Tests]] How portable is this System?
    -  Running [[CL-BENCH]]
    -  AllegroCL Apps still works in *our* CL?
-   -  REPL comfy for [[Common Lisp]] Hacker `(lisp-repl)
-   -  _Optionally_ enable SubL System `(init-subl)`
+   -  Comfy for [[Common Lisp REPL]] `starts as if Called  (lisp-repl)
+   -  _Optionally_ not enable SubL System until `(init-subl)`
    -  Default and most typical startup Still can load any runtime modules 
-   -  Remote/Local IDE Development over CUSP/SWANK (Without CYC)
+   -  Remote/Local IDE Development over CUSP/SWANK (With or without CYC)
+   -  Most compatable for when ASDF/QuickLisp is Enabled
 
 [[SubL Startup Mode]]
    -  Confirming no need for Common Lisp Behaviours (Ensures some System can be compiled fully to C/C++)
@@ -54,36 +55,34 @@ as some startup modes allow certain types of use cases and testing
    -  [Optionally enable CL] `(init-lisp)
    -  then into a Run-Mode
 
-[[Lazy Mode]]  (Started automatically from IDE's during unit tests and random class access)
+[[Lazy Startup Mode]]  (Started automatically from IDE's during unit tests and random class access)
    - Ensures the system passes thru the Above modes and ready for Unit tests
    - For running JUnit Tests
    - Checking the multithread system boot
 
-[[SWI-Prolog Mode]]  (Ran as: swipl -l from_swipl.pl)
+[[SWI-Prolog JNI Startup Mode]]  (Ran as: swipl -l from_swipl.pl)
    -  Embeds CYC Inferencing into SWI-Prolog
    -  Boots thru as if in Lazy Mode and then onto a Run-Mode
 
-
-[["J" IDE Startup Mode]]
+[[Armedbear J IDE Startup]]  (Very awesome Lisp/Multilanguage IDE)
    -  Useful for Point and CLick of the above 
    -  Opening several REPLs at once
    -  Checking multithreading
 
 Run-mode Documentation
 
-  - [[ASDF Enabled]]
-  - [[QuickLisp Enabled]]
-  - Running [[SWANK]]/[[CUSP]] Server (port 4005 stuff)  Developing already working from [[Emacs]], [[Atom]], and [[Eclipse]] 
+  - Running [[SWANK]]/[[CUSP]] Server (port 4005 stuff)  
+  - Developing (already working) from [[Emacs IDE]], [[Atom IDE]], and [[Eclipse IDE]] 
   - [[Common Lisp REPL]]
-  - [[SubL]] (CYC's Lisp) [[REPL]]
+  - [[SubL REPL]] (CYC's Lisp) [
   - CYC SubLisp OO System loaded [[SUBLOOP]]
-  - CYC [[Peer]]/[[Client]]/[[Server]] (Port 3601 stuff)
-  - CYC Natural Language pGeneration]]/[[Understanding]] Modules
+  - CYC Peer/Client/Server ([Port 3601] stuff)
+  - CYC Natural Language [[Generation]]/[[Understanding]] Modules
   - CYC Semantic Knowledge Sources [[SKSI]] Modules
   - CYC Inference System Modules [[Tacticians]]
   - KB Content in CycL Language (aka as [[MELD]])
   - [[SUMO/KIF]] Support Tools and Content
-  - Open Connectivity Knowledge Base [[OCKB]]  ( P2P Ontology Edit/ Rule Engine control, ya know, Port 7777 Stuff)
+  - Open Knowledge Base Connectivity [[OKBC]]  ( P2P Ontology Edit/ Rule Engine control, ya know, Port 7777 Stuff)
   - [[LarKC Urban Computing]]  (EU's Large Knowledge Collider)
        ([[Plugins]] designed by the world-leading data scientists already configured with access to over 5 petabytes of live feds with 10,000s of metadata resources all over the world including NASA
           - yes all in one interface))
@@ -91,14 +90,12 @@ Run-mode Documentation
   - [[PENGINES]] SWI-Prolog [[Services]] (port 3020 stuff)
   - [[SubLisp Webserver]] (port 3602 stuff)
   - [[JSP Webserver]] (port 8080 stuff from)
-  - [[CORBA]]
-  - [[KRAKEN]]/[[FET]]
+  - [[CORBA]]//[[KRAKEN]]/[[FET]]
   - Hosting [[PrologMUD]] thru JNI (Port 4000 stuff)
   - Connected to [[IRC Bot]] or not (Port 3334 stuff)
   - [[JDWP Debugging]] (port 5005 stuff)
-  - [[Armedbear J IDE]] (Very awesome Lisp/Multilanguage IDE)
-  - [[CLOS/SubLOOP]] as KL-ONE Language (Like BABYLON but better)
-  - [[SHOP/STRIPs Planner]]
+  - CLOS/SubLOOP aka [[LispSync]] as KL-ONE Language (Like BABYLON but better) 
+  - [[SHOP2/STRIPs Planner]]
 
 
  --- Way more stuff to be listed ...
