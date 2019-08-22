@@ -71,8 +71,11 @@ as some startup modes allow certain types of use cases and testing
 
 Run-mode Documentation
 
-  - Running [[SWANK]]/[[CUSP]] Server (port 4005 stuff)  
-  - Developing (already working) from [[Emacs IDE]], [[Atom IDE]], and [[Eclipse IDE]] 
+  - [[SWANK/CUSP Server]] 
+  - [[SWANK/CUSP Server]] (port 4005 and 3005)  for the IDEs
+       -- [[Emacs IDE]]
+       -- [[Atom IDE]]
+       -- [[Eclipse IDE]] 
   - [[Common Lisp REPL]]
   - [[SubL REPL]] (CYC's Lisp) [
   - CYC SubLisp OO System loaded [[SUBLOOP]]
