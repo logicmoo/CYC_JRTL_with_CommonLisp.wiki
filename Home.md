@@ -47,55 +47,55 @@ ABCL Common Lisp "Compiled" Mode   ( cd platform:
 
 SubL Lisp Mode
    -  Confirming no need for Common Lisp Behaviours (Ensures System can be compiled fully to C/C++)
-   -  [Running Performance Tests]
-   -  [SubL Junits]
-   -  SubL [Translation/Compilation]
+   -  [[Running Performance Tests]]
+   -  [[SubL Junits]]
+   -  SubL [[Translation/Compilation]]
    -  ANSI Tests (IKVM, GCJ )
-   -  Running CL-BENCH [Is SubLisp faster than Common Lisp]
+   -  Running CL-BENCH [[Is SubLisp faster than Common Lisp]]
    -  Optionally enable CL
    -  then into a Run-Mode
 
-[JUNIT] Mode  (Started automatically from IDE)
+[[JUNIT]] Mode  (Started automatically from IDE)
    - Ensures the system passes thru the Above modes and ready for Unit tests
    - For running JUnit Tests
 
-[SWI-Prolog Mode]  (Ran as: swipl -l from_swipl.pl)
+[[SWI-Prolog Mode]]  (Ran as: swipl -l from_swipl.pl)
    -  Embeds CYC Inferencing into SWI-Prolog
    -  Boots thru as if in JUNIT Mode and then onto a Run-Mode
 
 
-[Building]
+[[Building]]
 
 Run-mode Documentation
 
-  - [ASDF Enabled]
-  - [QuickLisp Enabled]
-  - Running [SWANK]/[CUSP] Server (port 4005 stuff)  Developing already working from [Emacs], [Atom], and [Eclipse] 
-  - [Common Lisp REPL]
-  - [SubL] (CYC's Lisp) [REPL]
-  - CYC SubLisp OO System loaded [SUBLOOP]
-  - CYC [Peer]/[Client]/[Server] (Port 3601 stuff)
-  - CYC Natural Language pGeneration]/[Understanding] Modules
-  - CYC Semantic Knowledge Sources [SKSI] Modules
-  - CYC Inference System Modules [Tacticians]
-  - KB Content in CycL Language (aka as [MELD])
-  - [SUMO/KIF] Support Tools and Content
-  - Open Connectivity Knowledge Base [OCKB]  ( P2P Ontology Edit/ Rule Engine control, ya know, Port 7777 Stuff)
-  - [LarKC Urban Computing]  (EU's Large Knowledge Collider)
-       ([Plugins] designed by the world leading data scientists already configured with access to over 5 petabytes of live feds with 10,000s of metadata resources all over the world including NASA
+  - [[ASDF Enabled]]
+  - [[QuickLisp Enabled]]
+  - Running [[SWANK]]/[[CUSP]] Server (port 4005 stuff)  Developing already working from [[Emacs]], [[Atom]], and [[Eclipse]] 
+  - [[Common Lisp REPL]]
+  - [[SubL]] (CYC's Lisp) [[REPL]]
+  - CYC SubLisp OO System loaded [[SUBLOOP]]
+  - CYC [[Peer]]/[[Client]]/[[Server]] (Port 3601 stuff)
+  - CYC Natural Language pGeneration]]/[[Understanding]] Modules
+  - CYC Semantic Knowledge Sources [[SKSI]] Modules
+  - CYC Inference System Modules [[Tacticians]]
+  - KB Content in CycL Language (aka as [[MELD]])
+  - [[SUMO/KIF]] Support Tools and Content
+  - Open Connectivity Knowledge Base [[OCKB]]  ( P2P Ontology Edit/ Rule Engine control, ya know, Port 7777 Stuff)
+  - [[LarKC Urban Computing]]  (EU's Large Knowledge Collider)
+       ([[Plugins]] designed by the world leading data scientists already configured with access to over 5 petabytes of live feds with 10,000s of metadata resources all over the world including NASA
           - yes all in one interface))
-  - [SPARQL Services] (port 8020)
-  - [PENGINES] SWI-Prolog [Services] (port 3020 stuff)
-  - [SubLisp Webserver] (port 3602 stuff)
-  - [JSP Webserver] (port 8080 stuff from)
-  - [CORBA]
-  - [KRAKEN]/[FET]
-  - Hosting [PrologMUD] thru JNI (Port 4000 stuff)
-  - Connected to [IRC Bot] or not (Port 3334 stuff)
-  - [JDWP Debugging] (port 5005 stuff)
-  - [Armedbear J IDE] (Very awesome Lisp/Multilanguage IDE)
-  - [CLOS/SubLOOP] as KL-ONE Language (Like BABYLON but better)
-  - [SHOP/STRIPs Planner]
+  - [[SPARQL Services]] (port 8020)
+  - [[PENGINES]] SWI-Prolog [[Services]] (port 3020 stuff)
+  - [[SubLisp Webserver]] (port 3602 stuff)
+  - [[JSP Webserver]] (port 8080 stuff from)
+  - [[CORBA]]
+  - [[KRAKEN]]/[[FET]]
+  - Hosting [[PrologMUD]] thru JNI (Port 4000 stuff)
+  - Connected to [[IRC Bot]] or not (Port 3334 stuff)
+  - [[JDWP Debugging]] (port 5005 stuff)
+  - [[Armedbear J IDE]] (Very awesome Lisp/Multilanguage IDE)
+  - [[CLOS/SubLOOP]] as KL-ONE Language (Like BABYLON but better)
+  - [[SHOP/STRIPs Planner]]
 
 
  --- Way more stuff to be listed ...
@@ -105,6 +105,7 @@ Run-mode Documentation
 
 
 
-[Building]
+[[Building]]
+
 
 
