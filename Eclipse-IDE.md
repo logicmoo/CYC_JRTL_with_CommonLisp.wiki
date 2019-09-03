@@ -12,16 +12,25 @@ https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp
 # Notes
 _( PDE Client Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp )_
 
-The Client, in this case, is coded in java and no fun to update every month as SWANK evolves.  Our LarKC CUSP is special since the original author's CUSP does not keep up with all the SLIME/SWANK updates we pinned one version of the server and repackaged into CUSP and moved to port 3005 from 4005 (which currently runs an up to date SWANK for EMACS and Atom).
-Though we are continually updating the server to allow user synthesized (non-CL) content (Like SubLisp OOP, Java methods etc)
+The Client, in this case, is coded in java and the original author's CUSP does not keep up with all the SLIME/SWANK updates.  So we pinned one version of SWANK and repackaged into CUSP.  Moved to `port CUSP/3005` from `4005` (which currently runs an up to date `SWANK` for [EMACS IDE] and [Atom IDE] support).
 
-_(Server Source https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)
+Though not dead, since we are updating the CUSP/SWANK server to allow user synthesized (non-CL) content (Like SubLisp OOP, Java methods etc)
+
+_(Server Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_
+
 
 # Running
 
-Run: `./abclc --rcyc --cusp` or `./abclc --rcyc --all-features`
+On one machine (remote or local) Run the CYC Server:
 
-The port it uses is `CUSP/3005`
+`./abclc --rcyc --cusp` 
+
+or `./abclc --rcyc --all-features`
+
+
+
+The Eclipse PDE Client will connect to the server (defaults to `localhost:3005`)
+
 
 # Screenshot
 
