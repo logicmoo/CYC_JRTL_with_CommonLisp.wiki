@@ -16,9 +16,11 @@ The Client, in this case, is coded in java and the original author's CUSP does n
 
 Though not dead, since we are updating the CUSP/SWANK server to allow user synthesized (non-CL) content from [[CycL|CycL Language]] rules, [[SubLisp OOP|SUBLOOPS]], Java compiled methods with no docs and Javadoc methods etc to appear.
 
-The same rich information wheter your files edited are `.lisp` `.subl` `.cycl` `.pddl` or even `.ke`
-
 _(Server Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_
+
+The same rich information whether the files being edited are `.lisp` `.subl` `.cycl` `.pddl` or even `.ke`
+
+Also, the same infrastructure is to supply LSP (Language Server Protocol)
 
 
 # Running
