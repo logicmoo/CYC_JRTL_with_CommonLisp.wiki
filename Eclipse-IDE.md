@@ -1,0 +1,9 @@
+Install Eclipse IDE 3.7+
+
+Install http://www.logicmoo.org/Prokhor/cusp-plugin-features/
+
+Run:
+
+`./abclc --rcyc --cusp` or `./abclc --rcyc --all-features`
+
+The port it uses is `CUSP/3005`
