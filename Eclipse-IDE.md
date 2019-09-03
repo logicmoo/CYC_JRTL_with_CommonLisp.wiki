@@ -11,12 +11,10 @@ Install CUSP into Eclipse  Window->Install New Software-> New Update Site: `http
 # Notes
 
 _[The Client Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp)_, in this case, is written in java and the original author's CUSP did not keep up with all the SLIME/SWANK protocol updates (and non-protocol changes).
-So we pinned one version of Swank and repackaged `SWANK-*` into `CUSP-*` to avoid current and future package conflicts.
-Also, moved from `4005` to port `3005` which allows CYC to run an _up to date_ (via Quicklisp) version of SWANK for [[Emacs|EMACS IDE]] and [[Atom|Atom IDE]] IDE support.
+So we pinned one version of the lisp packages `SWANK-*` and renamed to `CUSP-*` to avoid current and future conflicts and as well moving to port `3005` which allows CYC to run an _up to date_ (via [Quicklisp](https://www.quicklisp.org/beta/)) version of SWANK Server for [[Emacs|EMACS IDE]] and [[Atom|Atom IDE]] IDE support on port 4005.
 
-We still are continually updating the CUSP/SWANK _[Server Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_ to allow user synthesized (non-CL) content from [[CycL|CycL Language]] rules, [[SubLisp OOP|SUBLOOPS]], Java compiled methods with no docs and Javadoc methods etc to appear.
+We still are continually updating the CUSP _[Server Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_ to allow non-CL content from users' [[CycL|CycL Language]] rules, [[SubLisp OOP|SUBLOOPS]], Java runtime and Javadocs to appear in popups and autocompletion of each other.   _(iow, comes from and adds to `.lisp`, `.class`, `.jar`, `.subl`, `.cycl`, `.pddl`, and even `.ke`)_    Still, need to figure out have to get this extra-info best into _up to date_ SWANK servers.
 
-The same rich information whether the files being edited are `.lisp` `.subl` `.cycl` `.pddl` or even `.ke`
 
 Hopefully soon, this same infrastructure created will be used to supply [[Language Server Protocol]] (LSP). 
 
