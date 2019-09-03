@@ -14,4 +14,4 @@ The port it uses is `CUSP/3005`
 
 Full list of threads
 
-!(https://www.dropbox.com/s/4ujo75ml55sz7y0/Screenshot%202019-06-12%2017.02.49.png?raw=1)
+![Full list of threads](https://www.dropbox.com/s/4ujo75ml55sz7y0/Screenshot%202019-06-12%2017.02.49.png?raw=1)
