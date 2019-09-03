@@ -4,7 +4,7 @@ Cusp (a version of Swank Server) adds live at runtime groveled language support/
 
 Install Eclipse IDE 3.7+
 
-Install CUSP into Eclipse  Window->Install New Software-> New Update Site: `https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/` _[Human Viewable](https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/site.xml)_
+Install CUSP into Eclipse  Window->Install New Software-> New Update Site: _[https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site//site.xml](https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/site.xml)_
 
 
 
