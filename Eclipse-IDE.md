@@ -16,11 +16,13 @@ The Client, in this case, is coded in java and the original author's CUSP does n
 
 Though not dead, since we are updating the CUSP/SWANK server to allow user synthesized (non-CL) content from [[CycL|CycL Language]] rules, [[SubLisp OOP|SUBLOOPS]], Java compiled methods with no docs and Javadoc methods etc to appear.
 
-_(Server Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_
-
 The same rich information whether the files being edited are `.lisp` `.subl` `.cycl` `.pddl` or even `.ke`
 
 Also, the same infrastructure is to supply LSP (Language Server Protocol)
+
+_(Server Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_
+
+
 
 
 # Running
@@ -32,8 +34,9 @@ On one machine (remote or local) Run the CYC Server:
 or `./abclc --rcyc --all-features`
 
 
-
 The Eclipse PDE Client will connect to the server (defaults to `localhost:3005`)
+
+Configured in Window -> Preferences -> CUSP
 
 
 # Screenshot
