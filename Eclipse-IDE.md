@@ -10,7 +10,7 @@ https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp
 
 
 # Notes
-_[Client Source](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp_
+_[Client Source](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp)_
 
 The Client, in this case, is coded in java and the original author's CUSP does not keep up with all the SLIME/SWANK updates.  So we pinned one version of SWANK and repackaged into CUSP.  Moved to port `3005` from `4005` which currently runs an _up to date_ (via Quicklisp) version of SWANK for [[EMACS IDE]] and [[Atom IDE]] support.
 
