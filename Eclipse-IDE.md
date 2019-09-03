@@ -8,4 +8,4 @@ Run:
 
 The port it uses is `CUSP/3005`
 
-![CUSP ](https://www.dropbox.com/s/4abgt3wlto4no6a/Screenshot%202019-04-29%2021.38.51.png?dl=0)
+![CUSP ](https://www.dropbox.com/s/4abgt3wlto4no6a/Screenshot%202019-04-29%2021.38.51.png?raw=1)
