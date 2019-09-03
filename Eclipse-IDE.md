@@ -1,10 +1,10 @@
 Install Eclipse IDE 3.7+
 
-Install CUSP.. 
+Install CUSP from the update site: 
 
-Update Site: https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/
+https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/
 
-Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp
+_( Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp )_
 
 
 
