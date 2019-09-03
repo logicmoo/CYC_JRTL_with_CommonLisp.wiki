@@ -1,6 +1,7 @@
 Install Eclipse IDE 3.7+
 
-Install http://www.logicmoo.org/Prokhor/cusp-plugin-features/
+Install CUSP.. https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp
+TODO make an update site like http://www.logicmoo.org/downloads/cusp
 
 Run:
 
