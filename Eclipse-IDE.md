@@ -1,8 +1,9 @@
 Install Eclipse IDE 3.7+
 
 Install CUSP.. https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp
+Update Site is https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/
+(Humans get a 404 nut Eclipse converts the URL to https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/site.xml
 
-TODO make an update site like http://www.logicmoo.org/downloads/cusp
 
 Run: `./abclc --rcyc --cusp` or `./abclc --rcyc --all-features`
 
