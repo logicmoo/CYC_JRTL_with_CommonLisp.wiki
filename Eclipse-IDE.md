@@ -4,12 +4,12 @@ Cusp (a version of Swank Server) adds live at runtime groveled language support/
 
 Install Eclipse IDE 3.7+
 
-Install CUSP into Eclipse  Window->Install New Software-> New Update Site: `https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/` _[Human Viewable](https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/site.xml)
+Install CUSP into Eclipse  Window->Install New Software-> New Update Site: `https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/` _[Human Viewable](https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/site.xml)_
 
 
 
 # Notes
-_[Client Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp)_
+_[Client Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp)_ and 
  _[Server Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_
 
 The Client, in this case, is coded in java and the original author's CUSP does not keep up with all the SLIME/SWANK updates.  So we pinned one version of SWANK and repackaged into CUSP.  Moved to port `3005` from `4005` which currently runs an _up to date_ (via Quicklisp) version of SWANK for [[EMACS IDE]] and [[Atom IDE]] support.
