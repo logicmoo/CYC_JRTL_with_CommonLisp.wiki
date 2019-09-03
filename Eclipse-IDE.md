@@ -4,9 +4,8 @@ Install CUSP..
 
 Update Site: https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/
 
-Sourcecode: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp
+Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp
 
-_(Humans get a 404 nut Eclipse converts the URL to https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp/update-site/site.xml)_
 
 
 Run: `./abclc --rcyc --cusp` or `./abclc --rcyc --all-features`
