@@ -16,7 +16,7 @@ We still are continually updating the CUSP/SWANK _[Server Source code](https://g
 
 The same rich information whether the files being edited are `.lisp` `.subl` `.cycl` `.pddl` or even `.ke`
 
-Hopefully soon, the same infrastructure will be used to supply [[Language Server Protocol]] (LSP). 
+Hopefully soon, this same infrastructure created will be used to supply [[Language Server Protocol]] (LSP). 
 
 
 # Running
