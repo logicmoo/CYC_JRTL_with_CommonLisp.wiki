@@ -10,7 +10,8 @@ https://raw.githubusercontent.com/TeamSPoon/CYC_JRTL_with_CommonLisp/master/cusp
 
 
 # Notes
-_[Client Source](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp)_
+_[Client Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp)_
+ _[Server Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_
 
 The Client, in this case, is coded in java and the original author's CUSP does not keep up with all the SLIME/SWANK updates.  So we pinned one version of SWANK and repackaged into CUSP.  Moved to port `3005` from `4005` which currently runs an _up to date_ (via Quicklisp) version of SWANK for [[EMACS IDE]] and [[Atom IDE]] support.
 
@@ -19,8 +20,6 @@ Though not dead, since we are updating the CUSP/SWANK server to allow user synth
 The same rich information whether the files being edited are `.lisp` `.subl` `.cycl` `.pddl` or even `.ke`
 
 Hopefully soon, the same infrastructure will be used to supply Language Server Protocol (LSP). 
-
-_(Server Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp )_
 
 
 # Running
