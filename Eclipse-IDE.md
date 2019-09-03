@@ -10,7 +10,9 @@ Install CUSP into Eclipse  Window->Install New Software-> New Update Site: `http
 
 # Notes
 
-_[The Client Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp)_, in this case, is written in java and the original author's CUSP did not keep up with all the SLIME/SWANK protocol updates (and non-protocol changes).    So we pinned one version of Swank and repackaged into `SWANK-*` to `CUSP-*` to avoid current and future conflicts.  Also, moved to port `3005` from `4005` which allows CYC to run an _up to date_ (via Quicklisp) version of SWANK for [[Emacs|EMACS IDE]] and [[Atom|Atom IDE]] IDE support.
+_[The Client Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp)_, in this case, is written in java and the original author's CUSP did not keep up with all the SLIME/SWANK protocol updates (and non-protocol changes).
+So we pinned one version of Swank and repackaged `SWANK-*` into `CUSP-*` to avoid current and future package conflicts.
+Also, moved from `4005` to port `3005` which allows CYC to run an _up to date_ (via Quicklisp) version of SWANK for [[Emacs|EMACS IDE]] and [[Atom|Atom IDE]] IDE support.
 
 We still are continually updating the CUSP/SWANK _[Server Source code](https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_ to allow user synthesized (non-CL) content from [[CycL|CycL Language]] rules, [[SubLisp OOP|SUBLOOPS]], Java compiled methods with no docs and Javadoc methods etc to appear.
 
