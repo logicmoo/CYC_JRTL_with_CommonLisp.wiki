@@ -14,7 +14,7 @@ _( PDE Client Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree
 
 The Client, in this case, is coded in java and the original author's CUSP does not keep up with all the SLIME/SWANK updates.  So we pinned one version of SWANK and repackaged into CUSP.  Moved to `port CUSP/3005` from `4005` (which currently runs an up to date `SWANK` for [[EMACS IDE]] and [[Atom IDE]] support).
 
-Though not dead, since we are updating the CUSP/SWANK server to allow user synthesized (non-CL) content (Like [CycL|[CycL Language]] rules,  SubLisp [[SubLOOPS]], Java compiled methods with no docs and Javadoc methods etc to appear)
+Though not dead, since we are updating the CUSP/SWANK server to allow user synthesized (non-CL) content (Like [[CycL|CycL Language]] rules,  SubLisp [[SubLOOPS]], Java compiled methods with no docs and Javadoc methods etc to appear)
 
 _(Server Source: https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/platform/site-lisp/cusp)_
 
