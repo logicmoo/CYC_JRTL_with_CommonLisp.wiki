@@ -1,11 +1,10 @@
 Install Eclipse IDE 3.7+
 
 Install CUSP.. https://github.com/TeamSPoon/CYC_JRTL_with_CommonLisp/tree/master/cusp
+
 TODO make an update site like http://www.logicmoo.org/downloads/cusp
 
-Run:
-
-`./abclc --rcyc --cusp` or `./abclc --rcyc --all-features`
+Run: `./abclc --rcyc --cusp` or `./abclc --rcyc --all-features`
 
 The port it uses is `CUSP/3005`
 
